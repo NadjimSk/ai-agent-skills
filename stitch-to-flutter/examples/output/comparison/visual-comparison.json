@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "kind": "visual-comparison",
+  "reference": {
+    "path": "examples/fixture export/screen.png",
+    "sha256": "d54dd6224df4c5c956bba46d45bff4e4bce14d23a77f5bffacdfe4178c23c2ae",
+    "original_size": [
+      360,
+      640
+    ],
+    "compared_size": [
+      360,
+      640
+    ],
+    "crop_ltrb": null,
+    "scale": 1,
+    "aspect_ratio": 0.5625
+  },
+  "actual": {
+    "path": "examples/actual.png",
+    "sha256": "3ac93941b95c1a9c4ef6c686677c91e3c1bad3619db0911d65919f5324934a83",
+    "original_size": [
+      390,
+      700
+    ],
+    "compared_size": [
+      390,
+      700
+    ],
+    "crop_ltrb": null,
+    "scale": 1,
+    "aspect_ratio": 0.5571428571428572
+  },
+  "original_dimensions_equal": false,
+  "compared_dimensions_equal": false,
+  "alignment": "top-left, native pixels, no registration or resizing",
+  "artifacts": [
+    "comparison.png"
+  ],
+  "genuine_visual_inspection": "NOT VERIFIED",
+  "acceptance": "NOT ASSESSED",
+  "limitations": [
+    "System bars, DPR, fonts and live content can differ. Dimensions and pixel differences are not acceptance evidence on their own.",
+    "Side-by-side alpha composited onto neutral canvas. Optional overlay/difference use white background and equal-sized native crops."
+  ]
+}

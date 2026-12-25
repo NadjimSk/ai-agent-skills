@@ -1,0 +1,629 @@
+{
+  "schema_version": "1.0",
+  "kind": "stitch-analysis",
+  "input": "examples/fixture export.zip",
+  "files": {
+    "DESIGN.md": {
+      "sha256": "716b5cfe571c55f4354d79aee52078d41793e928f6eeec69a7a3040bd2368b50",
+      "bytes": 185
+    },
+    "code.html": {
+      "sha256": "1399703b1455d7513d28809c3bbbe85a3006ff321396dc46a1339f9d9620ce69",
+      "bytes": 778
+    },
+    "screen.png": {
+      "sha256": "d54dd6224df4c5c956bba46d45bff4e4bce14d23a77f5bffacdfe4178c23c2ae",
+      "bytes": 5335
+    }
+  },
+  "screenshot": {
+    "width": 360,
+    "height": 640,
+    "format": "PNG"
+  },
+  "tokens": [
+    {
+      "id": 1,
+      "property": "--primary",
+      "value": "#11243A",
+      "source": "code.html",
+      "line": 2,
+      "context": ":root",
+      "conditions": [],
+      "category": "custom",
+      "status": "extracted",
+      "normalized_color": "#11243AFF",
+      "important": false
+    },
+    {
+      "id": 2,
+      "property": "--space",
+      "value": "12px",
+      "source": "code.html",
+      "line": 2,
+      "context": ":root",
+      "conditions": [],
+      "category": "custom",
+      "status": "extracted",
+      "important": false
+    },
+    {
+      "id": 3,
+      "property": "background",
+      "value": "var(--primary)",
+      "source": "code.html",
+      "line": 3,
+      "context": ".card",
+      "conditions": [],
+      "category": "color",
+      "status": "unresolved",
+      "important": false
+    },
+    {
+      "id": 4,
+      "property": "padding",
+      "value": "calc(2 * var(--space))",
+      "source": "code.html",
+      "line": 3,
+      "context": ".card",
+      "conditions": [],
+      "category": "layout",
+      "status": "unresolved",
+      "important": false
+    },
+    {
+      "id": 5,
+      "property": "border-radius",
+      "value": "12px",
+      "source": "code.html",
+      "line": 3,
+      "context": ".card",
+      "conditions": [],
+      "category": "component",
+      "status": "extracted",
+      "important": false
+    },
+    {
+      "id": 6,
+      "property": "display",
+      "value": "grid",
+      "source": "code.html",
+      "line": 4,
+      "context": ".card",
+      "conditions": [
+        "@media (min-width: 600px)"
+      ],
+      "category": "layout",
+      "status": "extracted",
+      "important": false
+    },
+    {
+      "id": 7,
+      "property": "gap",
+      "value": "16px",
+      "source": "code.html",
+      "line": 4,
+      "context": ".card",
+      "conditions": [
+        "@media (min-width: 600px)"
+      ],
+      "category": "layout",
+      "status": "extracted",
+      "important": false
+    },
+    {
+      "id": 8,
+      "property": "font-family",
+      "value": "Demo",
+      "source": "code.html",
+      "line": 5,
+      "context": "@font-face ",
+      "conditions": [],
+      "category": "typography",
+      "status": "extracted",
+      "important": false
+    },
+    {
+      "id": 9,
+      "property": "src",
+      "value": "url(\"demo.woff2\")",
+      "source": "code.html",
+      "line": 5,
+      "context": "@font-face ",
+      "conditions": [],
+      "category": "other",
+      "status": "extracted",
+      "important": false
+    },
+    {
+      "id": 10,
+      "property": "color",
+      "value": "#11243A",
+      "source": "code.html",
+      "line": 6,
+      "context": "tailwind.config.theme.colors",
+      "conditions": [],
+      "category": "color",
+      "status": "extracted",
+      "name": "primary",
+      "normalized_color": "#11243AFF"
+    },
+    {
+      "id": 11,
+      "property": "font-family",
+      "value": "Demo, sans-serif",
+      "source": "code.html",
+      "line": 6,
+      "context": "tailwind.config.theme.fontFamily",
+      "conditions": [],
+      "category": "typography",
+      "status": "unresolved",
+      "name": "body"
+    },
+    {
+      "id": 12,
+      "property": "spacing",
+      "value": "12px",
+      "source": "code.html",
+      "line": 6,
+      "context": "tailwind.config.theme.spacing",
+      "conditions": [],
+      "category": "layout",
+      "status": "extracted",
+      "name": "3"
+    },
+    {
+      "id": 13,
+      "property": "background-color",
+      "value": "#11243A",
+      "source": "code.html",
+      "line": 7,
+      "context": "element 5 <body> class bg-primary",
+      "conditions": [],
+      "category": "color",
+      "status": "inferred",
+      "normalized_color": "#11243AFF"
+    },
+    {
+      "id": 14,
+      "property": "display",
+      "value": "flex",
+      "source": "code.html",
+      "line": 7,
+      "context": "element 6 <main> class flex",
+      "conditions": [],
+      "category": "layout",
+      "status": "inferred"
+    },
+    {
+      "id": 15,
+      "property": "flex-direction",
+      "value": "column",
+      "source": "code.html",
+      "line": 7,
+      "context": "element 6 <main> class flex-col",
+      "conditions": [],
+      "category": "layout",
+      "status": "inferred"
+    },
+    {
+      "id": 16,
+      "property": "gap",
+      "value": "12px",
+      "source": "code.html",
+      "line": 7,
+      "context": "element 6 <main> class gap-3",
+      "conditions": [],
+      "category": "layout",
+      "status": "inferred"
+    },
+    {
+      "id": 17,
+      "property": "display",
+      "value": "grid",
+      "source": "code.html",
+      "line": 7,
+      "context": "element 6 <main> class md:grid",
+      "conditions": [
+        "md"
+      ],
+      "category": "layout",
+      "status": "inferred"
+    },
+    {
+      "id": 18,
+      "property": "grid-template-columns",
+      "value": "repeat(2, minmax(0, 1fr))",
+      "source": "code.html",
+      "line": 7,
+      "context": "element 6 <main> class grid-cols-2",
+      "conditions": [],
+      "category": "layout",
+      "status": "inferred"
+    },
+    {
+      "id": 19,
+      "property": "background-color",
+      "value": "#ffffff",
+      "source": "code.html",
+      "line": 7,
+      "context": "element 7 inline style",
+      "conditions": [],
+      "category": "color",
+      "status": "extracted",
+      "normalized_color": "#FFFFFFFF",
+      "important": false
+    },
+    {
+      "id": 20,
+      "property": "font-size",
+      "value": "16px",
+      "source": "code.html",
+      "line": 7,
+      "context": "element 7 inline style",
+      "conditions": [],
+      "category": "typography",
+      "status": "extracted",
+      "important": false
+    },
+    {
+      "id": 21,
+      "property": "opacity",
+      "value": "0.8",
+      "source": "code.html",
+      "line": 7,
+      "context": "element 7 inline style",
+      "conditions": [],
+      "category": "color",
+      "status": "extracted",
+      "important": false
+    },
+    {
+      "id": 22,
+      "property": "utility-class",
+      "value": "card",
+      "source": "code.html",
+      "line": 7,
+      "context": "element 7 <div> class card",
+      "conditions": [],
+      "category": "other",
+      "status": "unresolved"
+    },
+    {
+      "id": 23,
+      "property": "border-radius",
+      "value": "12px",
+      "source": "code.html",
+      "line": 7,
+      "context": "element 7 <div> class rounded-[12px]",
+      "conditions": [],
+      "category": "component",
+      "status": "extracted"
+    },
+    {
+      "id": 24,
+      "property": "color",
+      "value": "#11243A",
+      "source": "code.html",
+      "line": 7,
+      "context": "element 7 <div> class text-[#11243A]",
+      "conditions": [],
+      "category": "color",
+      "status": "extracted",
+      "normalized_color": "#11243AFF"
+    },
+    {
+      "id": 25,
+      "property": "padding-inline",
+      "value": "14px",
+      "source": "code.html",
+      "line": 7,
+      "context": "element 8 <button> class px-[14px]",
+      "conditions": [],
+      "category": "layout",
+      "status": "extracted"
+    },
+    {
+      "id": 26,
+      "property": "font-size",
+      "value": "16px",
+      "source": "code.html",
+      "line": 7,
+      "context": "element 8 <button> class text-[16px]",
+      "conditions": [],
+      "category": "typography",
+      "status": "extracted"
+    },
+    {
+      "id": 27,
+      "property": "color",
+      "value": "#224466",
+      "source": "DESIGN.md",
+      "line": 5,
+      "context": "Colors",
+      "conditions": [],
+      "category": "color",
+      "status": "extracted",
+      "name": "primary",
+      "normalized_color": "#224466FF"
+    },
+    {
+      "id": 28,
+      "property": "color",
+      "value": "#FFFFFF",
+      "source": "DESIGN.md",
+      "line": 6,
+      "context": "Colors",
+      "conditions": [],
+      "category": "color",
+      "status": "extracted",
+      "name": "surface",
+      "normalized_color": "#FFFFFFFF"
+    },
+    {
+      "id": 29,
+      "property": "aliascolor",
+      "value": "#11243A",
+      "source": "DESIGN.md",
+      "line": 7,
+      "context": "Colors",
+      "conditions": [],
+      "category": "color",
+      "status": "extracted",
+      "name": "aliasColor",
+      "normalized_color": "#11243AFF"
+    },
+    {
+      "id": 30,
+      "property": "gap",
+      "value": "12px",
+      "source": "DESIGN.md",
+      "line": 9,
+      "context": "Spacing",
+      "conditions": [],
+      "category": "layout",
+      "status": "extracted",
+      "name": "gap"
+    },
+    {
+      "id": 31,
+      "property": "font-size",
+      "value": "16px",
+      "source": "DESIGN.md",
+      "line": 11,
+      "context": "Typography",
+      "conditions": [],
+      "category": "typography",
+      "status": "extracted",
+      "name": "font-size"
+    }
+  ],
+  "conflicts": [
+    {
+      "key": "primary",
+      "token_ids": [
+        1,
+        10,
+        27
+      ],
+      "values": [
+        "#11243AFF",
+        "#224466FF"
+      ],
+      "reason": "Same normalized name, differing declarations; verify role, scope and authority"
+    }
+  ],
+  "duplicates": [
+    {
+      "property": "border-radius",
+      "value": "12px",
+      "token_ids": [
+        5,
+        23
+      ]
+    },
+    {
+      "property": "display",
+      "value": "grid",
+      "token_ids": [
+        6,
+        17
+      ]
+    },
+    {
+      "property": "color",
+      "value": "#11243AFF",
+      "token_ids": [
+        10,
+        24
+      ]
+    },
+    {
+      "property": "gap",
+      "value": "12px",
+      "token_ids": [
+        16,
+        30
+      ]
+    },
+    {
+      "property": "font-size",
+      "value": "16px",
+      "token_ids": [
+        20,
+        26,
+        31
+      ]
+    }
+  ],
+  "unresolved": [
+    {
+      "token_id": 3,
+      "reason": "Expression, unsupported utility or dynamic/context-dependent value"
+    },
+    {
+      "token_id": 4,
+      "reason": "Expression, unsupported utility or dynamic/context-dependent value"
+    },
+    {
+      "token_id": 11,
+      "reason": "Expression, unsupported utility or dynamic/context-dependent value"
+    },
+    {
+      "token_id": 22,
+      "reason": "Expression, unsupported utility or dynamic/context-dependent value"
+    }
+  ],
+  "breakpoints": [
+    {
+      "source": "code.html",
+      "line": 4,
+      "value": "@media (min-width: 600px)"
+    },
+    {
+      "source": "code.html",
+      "line": 7,
+      "value": "md"
+    }
+  ],
+  "assets": [
+    {
+      "source": "code.html",
+      "line": 7,
+      "tag": "img",
+      "attribute": "src",
+      "value": "icon.svg"
+    },
+    {
+      "source": "code.html",
+      "line": 5,
+      "attribute": "css-url",
+      "value": "demo.woff2"
+    }
+  ],
+  "inventory": {
+    "body": 1,
+    "button": 1,
+    "div": 1,
+    "head": 1,
+    "html": 1,
+    "img": 1,
+    "main": 1,
+    "script": 1,
+    "style": 1
+  },
+  "elements": [
+    {
+      "id": 1,
+      "tag": "html",
+      "line": 1,
+      "classes": [],
+      "style": "",
+      "parent_id": null,
+      "text_excerpt": "",
+      "attributes": {}
+    },
+    {
+      "id": 2,
+      "tag": "head",
+      "line": 1,
+      "classes": [],
+      "style": "",
+      "parent_id": 1,
+      "text_excerpt": "",
+      "attributes": {}
+    },
+    {
+      "id": 3,
+      "tag": "style",
+      "line": 1,
+      "classes": [],
+      "style": "",
+      "parent_id": 2,
+      "text_excerpt": "",
+      "attributes": {}
+    },
+    {
+      "id": 4,
+      "tag": "script",
+      "line": 6,
+      "classes": [],
+      "style": "",
+      "parent_id": 2,
+      "text_excerpt": "",
+      "attributes": {}
+    },
+    {
+      "id": 5,
+      "tag": "body",
+      "line": 7,
+      "classes": [
+        "bg-primary"
+      ],
+      "style": "",
+      "parent_id": 1,
+      "text_excerpt": "",
+      "attributes": {}
+    },
+    {
+      "id": 6,
+      "tag": "main",
+      "line": 7,
+      "classes": [
+        "flex",
+        "flex-col",
+        "gap-3",
+        "md:grid",
+        "grid-cols-2"
+      ],
+      "style": "",
+      "parent_id": 5,
+      "text_excerpt": "",
+      "attributes": {}
+    },
+    {
+      "id": 7,
+      "tag": "div",
+      "line": 7,
+      "classes": [
+        "card",
+        "rounded-[12px]",
+        "text-[#11243A]"
+      ],
+      "style": "background-color: #ffffff; font-size: 16px; opacity: 0.8",
+      "parent_id": 6,
+      "text_excerpt": "",
+      "attributes": {}
+    },
+    {
+      "id": 8,
+      "tag": "button",
+      "line": 7,
+      "classes": [
+        "px-[14px]",
+        "text-[16px]"
+      ],
+      "style": "",
+      "parent_id": 7,
+      "text_excerpt": "Example",
+      "attributes": {}
+    },
+    {
+      "id": 9,
+      "tag": "img",
+      "line": 7,
+      "classes": [],
+      "style": "",
+      "parent_id": 6,
+      "text_excerpt": "",
+      "attributes": {
+        "alt": "Example icon"
+      }
+    }
+  ],
+  "limitations": [
+    "Static declarations only; no computed cascade, specificity, inheritance, browser layout or JS execution.",
+    "Named conflicts and duplicates are candidates, not cascade errors.",
+    "Owner approval of the screen/version must be established separately."
+  ]
+}

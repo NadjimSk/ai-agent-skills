@@ -1,0 +1,12 @@
+# Responsive layout and accessibility
+
+Use LayoutBuilder for parent constraints, MediaQuery for device/insets/text scaling; choose breakpoints using approved design and real content. Flutter logical pixels = physical pixels / devicePixelRatio; record both. Browser viewport, DPR and system bars may differ, so never scale blindly from the PNG.
+
+- RenderFlex overflow: identify which axis is bounded, allow Text to wrap, use Expanded/Flexible only inside bounded Flex; use Wrap or stack controls vertically when necessary. Ellipsis only when information can safely be truncated and full content remains accessible. No indiscriminate FittedBox, tiny fonts or clipping.
+- In unbounded scroll axis, avoid Expanded and infinite height; use slivers, bounded SizedBox for independent panes, or one scroll parent. ListView inside Column requires bounded height (Expanded); avoid nested scrollables and expensive shrinkWrap on long lists.
+- Grid: derive count from available width/minimum card width and gaps; ensure cards tolerate variable text height. Prefer list on narrow layouts if approved. Test widths around breakpoints.
+- Keyboard: use Scaffold resizeToAvoidBottomInset, scrollable forms and viewInsets where relevant; focused field and submit remain reachable. Use SafeArea for system bars/cutouts, without double-padding nested shells.
+- French long labels, Arabic/RTL where existing localization supports it: use EdgeInsetsDirectional, AlignmentDirectional, TextAlign.start, Directionality and appropriate icon mirroring. Do not change locale policies or add languages. Test actual long localized labels rather than placeholders only.
+- Respect MediaQuery.textScaler and semantic text hierarchy; test default and enlarged scaling (e.g. 1.3 and 2.0 if supported). Maintain readable contrast (WCAG guidance 4.5:1 normal text, 3:1 large text), focus order, semantic labels and usable touch targets (Material typically 48 logical px). Do not rely solely on color for status.
+
+Test representative narrow logical viewport (e.g. 320/360), actual Android size, wide layout if supported, portrait/landscape per app policy, long strings, multi-line content, large text, keyboard, RTL if supported. Widget tests should check no Flutter exceptions/overflow, reachability, correct action availability and scroll behavior. Record fixture widths, text scale, locale and failures; never assert physical parity using only widget tests.

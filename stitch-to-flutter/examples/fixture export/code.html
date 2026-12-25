@@ -1,0 +1,7 @@
+<!doctype html><html><head><style>
+:root { --primary: #11243A; --space: 12px; }
+.card { background: var(--primary); padding: calc(2 * var(--space)); border-radius: 12px; }
+@media (min-width: 600px) { .card { display: grid; gap: 16px; } }
+@font-face { font-family: Demo; src: url('demo.woff2'); }
+</style><script>tailwind.config = {theme: {extend: {colors: {primary: '#11243A'}, spacing: {'3': '12px'}, fontFamily: {body: ['Demo', 'sans-serif']}}}};</script></head>
+<body class="bg-primary"><main class="flex flex-col gap-3 md:grid grid-cols-2"><div class="card rounded-[12px] text-[#11243A]" style="background-color: #ffffff; font-size: 16px; opacity: 0.8"><button class="px-[14px] text-[16px]">Example</button></div><img src="icon.svg" alt="Example icon"></main></body></html>

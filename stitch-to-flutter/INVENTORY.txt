@@ -1,0 +1,34 @@
+Exact package file inventory (relative paths):
+INVENTORY.txt
+README.md
+SKILL.md
+VALIDATION.md
+examples/actual.png
+examples/checkpoint.md
+examples/fixture export/DESIGN.md
+examples/fixture export/code.html
+examples/fixture export/screen.png
+examples/fixture export.zip
+examples/fixture theme/app_colors.dart
+examples/literie-royale-profile.json
+examples/output/analysis/flutter-theme-audit.json
+examples/output/analysis/flutter-theme-audit.md
+examples/output/analysis/stitch-analysis.json
+examples/output/analysis/stitch-analysis.md
+examples/output/comparison/comparison.png
+examples/output/comparison/visual-comparison.json
+examples/output/comparison/visual-comparison.md
+references/application-states.md
+references/design-system-parity.md
+references/html-to-flutter.md
+references/responsive-layout.md
+references/schema.md
+references/stitch-export-analysis.md
+references/visual-acceptance.md
+requirements.txt
+scripts/analyze_stitch.py
+scripts/audit_flutter_theme.py
+scripts/common.py
+scripts/compare_screens.py
+scripts/validate_skill.py
+tests/test_skill.py

@@ -1,0 +1,429 @@
+{
+  "schema_version": "1.0",
+  "kind": "flutter-theme-audit",
+  "theme_dir": "examples/fixture theme",
+  "stitch_analysis_sha256": "011ec7c83b4b979ac78bf47cddfb51a125b025dbdafd0a18b8b27731e1edf307",
+  "sources": [
+    {
+      "path": "examples/fixture theme/app_colors.dart",
+      "sha256": "3470d328b28ed2667d225cb402fda83cd5edc8d8002b59f4c82357db3a5a89d4"
+    }
+  ],
+  "entries": [
+    {
+      "id": 1,
+      "name": "primary",
+      "qualified_name": "DemoColors.primary",
+      "category": "color",
+      "expression": "Color(0xFF11243A)",
+      "source": "examples/fixture theme/app_colors.dart",
+      "line": 3,
+      "status": "literal",
+      "normalized_color": "#11243AFF"
+    },
+    {
+      "id": 2,
+      "name": "aliasColor",
+      "qualified_name": "DemoColors.aliasColor",
+      "category": "color",
+      "expression": "primary",
+      "source": "examples/fixture theme/app_colors.dart",
+      "line": 4,
+      "status": "alias",
+      "normalized_color": "#11243AFF",
+      "alias_of": 1
+    },
+    {
+      "id": 3,
+      "name": "surface",
+      "qualified_name": "DemoColors.surface",
+      "category": "color",
+      "expression": "Color(0xFFFFFFFF)",
+      "source": "examples/fixture theme/app_colors.dart",
+      "line": 5,
+      "status": "literal",
+      "normalized_color": "#FFFFFFFF"
+    },
+    {
+      "id": 4,
+      "name": "dynamicColor",
+      "qualified_name": "DemoColors.dynamicColor",
+      "category": "color",
+      "expression": "Theme.of(context).colorScheme.primary",
+      "source": "examples/fixture theme/app_colors.dart",
+      "line": 6,
+      "status": "unresolved"
+    },
+    {
+      "id": 5,
+      "name": "gap",
+      "qualified_name": "DemoTokens.gap",
+      "category": "spacing",
+      "expression": "12",
+      "source": "examples/fixture theme/app_colors.dart",
+      "line": 9,
+      "status": "literal",
+      "numeric_value": 12.0
+    },
+    {
+      "id": 6,
+      "name": "radius",
+      "qualified_name": "DemoTokens.radius",
+      "category": "radius",
+      "expression": "12",
+      "source": "examples/fixture theme/app_colors.dart",
+      "line": 10,
+      "status": "literal",
+      "numeric_value": 12.0
+    },
+    {
+      "id": 7,
+      "name": "body",
+      "qualified_name": "DemoTokens.body",
+      "category": "typography",
+      "expression": "TextStyle(fontSize: 16, fontWeight: FontWeight.w500)",
+      "source": "examples/fixture theme/app_colors.dart",
+      "line": 11,
+      "status": "partial",
+      "fields": {
+        "fontSize": "16",
+        "fontWeight": "FontWeight.w500"
+      }
+    },
+    {
+      "id": 8,
+      "name": "light",
+      "qualified_name": "DemoTokens.light",
+      "category": "theme",
+      "expression": "ThemeData(colorScheme: ColorScheme.light())",
+      "source": "examples/fixture theme/app_colors.dart",
+      "line": 12,
+      "status": "unresolved"
+    }
+  ],
+  "references": [
+    {
+      "source": "examples/fixture theme/app_colors.dart",
+      "line": 6,
+      "value": "Theme.of"
+    },
+    {
+      "source": "examples/fixture theme/app_colors.dart",
+      "line": 11,
+      "value": "TextStyle"
+    },
+    {
+      "source": "examples/fixture theme/app_colors.dart",
+      "line": 11,
+      "value": "TextStyle"
+    },
+    {
+      "source": "examples/fixture theme/app_colors.dart",
+      "line": 12,
+      "value": "ThemeData"
+    },
+    {
+      "source": "examples/fixture theme/app_colors.dart",
+      "line": 12,
+      "value": "ThemeData"
+    },
+    {
+      "source": "examples/fixture theme/app_colors.dart",
+      "line": 12,
+      "value": "ColorScheme"
+    }
+  ],
+  "widgets": [],
+  "comparisons": [
+    {
+      "token_id": 1,
+      "property": "--primary",
+      "value": "#11243A",
+      "classification": "Exact match",
+      "candidate_ids": [
+        1,
+        2
+      ],
+      "reason": "Identical RGBA value; semantic role still requires verification."
+    },
+    {
+      "token_id": 2,
+      "property": "--space",
+      "value": "12px",
+      "classification": "Unresolved dynamic value",
+      "candidate_ids": [],
+      "reason": "Static comparison cannot establish this value."
+    },
+    {
+      "token_id": 3,
+      "property": "background",
+      "value": "var(--primary)",
+      "classification": "Unresolved dynamic value",
+      "candidate_ids": [],
+      "reason": "Static comparison cannot establish this value."
+    },
+    {
+      "token_id": 4,
+      "property": "padding",
+      "value": "calc(2 * var(--space))",
+      "classification": "Unresolved dynamic value",
+      "candidate_ids": [],
+      "reason": "Static comparison cannot establish this value."
+    },
+    {
+      "token_id": 5,
+      "property": "border-radius",
+      "value": "12px",
+      "classification": "Potential equivalent",
+      "candidate_ids": [
+        5,
+        6
+      ],
+      "reason": "Numeric CSS px versus Dart logical pixels is not proven equivalent; verify role and scale."
+    },
+    {
+      "token_id": 6,
+      "property": "display",
+      "value": "grid",
+      "classification": "Unresolved dynamic value",
+      "candidate_ids": [],
+      "reason": "Static comparison cannot establish this value."
+    },
+    {
+      "token_id": 7,
+      "property": "gap",
+      "value": "16px",
+      "classification": "Missing token",
+      "candidate_ids": [],
+      "reason": "Numeric CSS px versus Dart logical pixels is not proven equivalent; verify role and scale."
+    },
+    {
+      "token_id": 8,
+      "property": "font-family",
+      "value": "Demo",
+      "classification": "Unresolved dynamic value",
+      "candidate_ids": [],
+      "reason": "Static comparison cannot establish this value."
+    },
+    {
+      "token_id": 9,
+      "property": "src",
+      "value": "url(\"demo.woff2\")",
+      "classification": "Unresolved dynamic value",
+      "candidate_ids": [],
+      "reason": "Static comparison cannot establish this value."
+    },
+    {
+      "token_id": 10,
+      "property": "color",
+      "value": "#11243A",
+      "classification": "Exact match",
+      "candidate_ids": [
+        1,
+        2
+      ],
+      "reason": "Identical RGBA value; semantic role still requires verification."
+    },
+    {
+      "token_id": 11,
+      "property": "font-family",
+      "value": "Demo, sans-serif",
+      "classification": "Unresolved dynamic value",
+      "candidate_ids": [
+        7
+      ],
+      "reason": "Static comparison cannot establish this value."
+    },
+    {
+      "token_id": 12,
+      "property": "spacing",
+      "value": "12px",
+      "classification": "Potential equivalent",
+      "candidate_ids": [
+        5,
+        6
+      ],
+      "reason": "Numeric CSS px versus Dart logical pixels is not proven equivalent; verify role and scale."
+    },
+    {
+      "token_id": 13,
+      "property": "background-color",
+      "value": "#11243A",
+      "classification": "Exact match",
+      "candidate_ids": [
+        1,
+        2
+      ],
+      "reason": "Identical RGBA value; semantic role still requires verification."
+    },
+    {
+      "token_id": 14,
+      "property": "display",
+      "value": "flex",
+      "classification": "Unresolved dynamic value",
+      "candidate_ids": [],
+      "reason": "Static comparison cannot establish this value."
+    },
+    {
+      "token_id": 15,
+      "property": "flex-direction",
+      "value": "column",
+      "classification": "Unresolved dynamic value",
+      "candidate_ids": [],
+      "reason": "Static comparison cannot establish this value."
+    },
+    {
+      "token_id": 16,
+      "property": "gap",
+      "value": "12px",
+      "classification": "Potential equivalent",
+      "candidate_ids": [
+        5,
+        6
+      ],
+      "reason": "Numeric CSS px versus Dart logical pixels is not proven equivalent; verify role and scale."
+    },
+    {
+      "token_id": 17,
+      "property": "display",
+      "value": "grid",
+      "classification": "Unresolved dynamic value",
+      "candidate_ids": [],
+      "reason": "Static comparison cannot establish this value."
+    },
+    {
+      "token_id": 18,
+      "property": "grid-template-columns",
+      "value": "repeat(2, minmax(0, 1fr))",
+      "classification": "Unresolved dynamic value",
+      "candidate_ids": [],
+      "reason": "Static comparison cannot establish this value."
+    },
+    {
+      "token_id": 19,
+      "property": "background-color",
+      "value": "#ffffff",
+      "classification": "Exact match",
+      "candidate_ids": [
+        3
+      ],
+      "reason": "Identical RGBA value; semantic role still requires verification."
+    },
+    {
+      "token_id": 20,
+      "property": "font-size",
+      "value": "16px",
+      "classification": "Missing token",
+      "candidate_ids": [],
+      "reason": "Numeric CSS px versus Dart logical pixels is not proven equivalent; verify role and scale."
+    },
+    {
+      "token_id": 21,
+      "property": "opacity",
+      "value": "0.8",
+      "classification": "Unresolved dynamic value",
+      "candidate_ids": [],
+      "reason": "Static comparison cannot establish this value."
+    },
+    {
+      "token_id": 22,
+      "property": "utility-class",
+      "value": "card",
+      "classification": "Unresolved dynamic value",
+      "candidate_ids": [],
+      "reason": "Static comparison cannot establish this value."
+    },
+    {
+      "token_id": 23,
+      "property": "border-radius",
+      "value": "12px",
+      "classification": "Potential equivalent",
+      "candidate_ids": [
+        5,
+        6
+      ],
+      "reason": "Numeric CSS px versus Dart logical pixels is not proven equivalent; verify role and scale."
+    },
+    {
+      "token_id": 24,
+      "property": "color",
+      "value": "#11243A",
+      "classification": "Exact match",
+      "candidate_ids": [
+        1,
+        2
+      ],
+      "reason": "Identical RGBA value; semantic role still requires verification."
+    },
+    {
+      "token_id": 25,
+      "property": "padding-inline",
+      "value": "14px",
+      "classification": "Missing token",
+      "candidate_ids": [],
+      "reason": "Numeric CSS px versus Dart logical pixels is not proven equivalent; verify role and scale."
+    },
+    {
+      "token_id": 26,
+      "property": "font-size",
+      "value": "16px",
+      "classification": "Missing token",
+      "candidate_ids": [],
+      "reason": "Numeric CSS px versus Dart logical pixels is not proven equivalent; verify role and scale."
+    },
+    {
+      "token_id": 27,
+      "property": "color",
+      "value": "#224466",
+      "classification": "Conflicting token",
+      "candidate_ids": [
+        1
+      ],
+      "reason": "Same normalized name has a different literal color; owner authority review required."
+    },
+    {
+      "token_id": 28,
+      "property": "color",
+      "value": "#FFFFFF",
+      "classification": "Exact match",
+      "candidate_ids": [
+        3
+      ],
+      "reason": "Identical RGBA value; semantic role still requires verification."
+    },
+    {
+      "token_id": 29,
+      "property": "aliascolor",
+      "value": "#11243A",
+      "classification": "Existing alias",
+      "candidate_ids": [
+        1,
+        2
+      ],
+      "reason": "Identical RGBA value; semantic role still requires verification."
+    },
+    {
+      "token_id": 30,
+      "property": "gap",
+      "value": "12px",
+      "classification": "Potential equivalent",
+      "candidate_ids": [
+        5,
+        6
+      ],
+      "reason": "Numeric CSS px versus Dart logical pixels is not proven equivalent; verify role and scale."
+    },
+    {
+      "token_id": 31,
+      "property": "font-size",
+      "value": "16px",
+      "classification": "Missing token",
+      "candidate_ids": [],
+      "reason": "Numeric CSS px versus Dart logical pixels is not proven equivalent; verify role and scale."
+    }
+  ],
+  "limitations": [
+    "Heuristic Dart scan, not analyzer AST or runtime ThemeData. Imports, shadowing, nested comments, getters, computed expressions, inheritance and conditional themes may be unresolved.",
+    "Exact colors do not establish semantic equivalence; inspect roles. No nearest-color substitutions."
+  ]
+}
