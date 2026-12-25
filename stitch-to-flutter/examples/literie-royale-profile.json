@@ -1,7 +1,7 @@
 {
   "project": "Literie Royale Admin",
-  "workspace": "D:\\astro_projects\\literie_royale_admin_app",
-  "export_root": "D:\\astro_projects\\Literie Royale APP Design\\Literie Royale APP Design v1.3.0",
+  "workspace": "",
+  "export_root": "Literie Royale APP Design v1.3.0",
   "theme_dir": "lib/app/theme",
   "required_project_references": ["lib/app/theme/app_colors.dart", "docs/design/README.md", "docs/design/STITCH_SCREEN_MAP.md"],
   "complementary_skills": ["flutter-ui-design", "android-control", "flutter-test-android-visually"],
