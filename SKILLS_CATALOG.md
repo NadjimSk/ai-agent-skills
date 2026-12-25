@@ -37,6 +37,8 @@ All entries below are references only; this repository does not copy their conte
 | Official Dart Skills | [dart-lang/skills](https://github.com/dart-lang/skills) / Dart | BSD-3-Clause | `npx skills add dart-lang/skills` | Repository verified; exact default selection not verified |
 | Flutter Expert | [jeffallan/claude-skills](https://github.com/jeffallan/claude-skills) / jeffallan | MIT | `npx skills add jeffallan/claude-skills --skill flutter-expert` | Verified |
 | Flutter Custom Design System | [TheSimpleApp/flutter-app-skills](https://github.com/TheSimpleApp/flutter-app-skills) / TheSimpleApp | MIT | `npx skills add TheSimpleApp/flutter-app-skills --skill flutter-custom-design-system` | Verified |
+| Flutter Test Android Visually | Run Flutter on a physical device/emulator, navigate, capture real ADB screenshots, read Flutter/logcat logs, and report evidence-based visual/runtime results; optional Figma comparison | [lukas-hinterleitner/visual-app-skills](https://github.com/lukas-hinterleitner/visual-app-skills) / Lukas Hinterleitner | Apache-2.0 | `npx skills add lukas-hinterleitner/visual-app-skills --skill flutter-test-android-visually` | Project | Ask to run the Flutter app on Android and verify a UI change with a captured screenshot and logs | Verified; Android/Flutter only; bundled helpers are Bash `.sh` scripts |
+| Android ADB | Discover and select devices, install/launch apps, interact by tap/swipe/text/key events, capture screenshots, record screens, and inspect logcat | [jaxkodex/skills](https://github.com/jaxkodex/skills) / jaxkodex | Not verified | `npx skills add jaxkodex/skills --skill adb` | Project | Ask to inspect an Android device, capture a screenshot, or investigate logcat | Verified; repository license not exposed as SPDX metadata; examples are Bash/Linux-oriented |
 
 ### Astro — project installation
 
@@ -49,6 +51,16 @@ All entries below are references only; this repository does not copy their conte
 ## Agent targets and security
 
 The official CLI documents `github-copilot`, `codex`, `kimi-code-cli`, and other agent identifiers; this catalog defaults to `github-copilot` and accepts `-Agent codex` or another explicit identifier. Qwen4 and DeepSeek are not asserted as CLI identifiers here; use the CLI's current supported-agent list before targeting them. The CLI installs to the current project by default and uses `-g` for global scope. Never pass secrets on the command line, inspect the plan, and stop on source or skill-name failures.
+
+## Flutter Android testing workflow and compatibility
+
+Recommended order: Writing Plans → Stitch to Flutter → Flutter Expert → Flutter Test Android Visually → Android ADB → Systematic Debugging → Verification Before Completion.
+
+Testing cycle: Implement → Run → Capture Screenshot → Inspect → Compare with approved Stitch design → Fix → Retest. `flutter-test-android-visually` explicitly supports Android devices/emulators, Flutter execution, ADB screenshots, UI navigation, Flutter/logcat logs, and concrete verdicts. It is Android-only and includes Bash helper scripts, so Windows users should translate them to PowerShell or invoke equivalent installed tools. `adb` supports device discovery, APK installation, app launching, taps, swipes, text/key input, screenshots, screen recording, and logcat; its instructions use Bash utilities such as `grep`, `which`, `ls`, `sleep`, `xargs`, and Unix paths. Both require Flutter/Android SDK tooling and `adb` in a resolvable SDK `platform-tools` location; USB debugging or an emulator is required for live testing, and multiple devices require an explicit serial.
+
+Screenshot capture is not visual verification by itself. The PNG must be successfully made available to a vision-capable model and actually inspected. If the model cannot inspect the image, report capture/log evidence only and mark visual verification as not verified. These skills must not be used to modify a device or application without explicit authorization.
+
+Deferred candidate: [ai-dashboad/flutter-skill](https://github.com/ai-dashboad/flutter-skill) — not approved for installation, MCP configuration, or Flutter dependency integration.
 
 ## Verification notes
 
